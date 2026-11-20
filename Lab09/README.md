@@ -19,6 +19,6 @@ Lab Resources:
 ***
 Homework: 
 
-Participate in the following Kaggle competition -> TODO. 
+Participate in the following Kaggle competition -> https://www.kaggle.com/t/8345cef976a745119729b199f628a29b. 
 
 Use PyTorch to create a training Pipeline and do several experiments on the MNIST dataset, following the rules. You will be graded based on the leaderboard. 
