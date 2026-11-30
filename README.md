@@ -30,6 +30,7 @@ Repository for the Neural Networks laboratory, "Alexandru Ioan Cuza" University,
 * [Lab05](./Lab05) 
 * [Lab06](./Lab06) 
 * [Lab09](./Lab09) (Homework 4: PyTorch Pipeline) 
+* [Lab10](./Lab10) (Homework 5: RL Project) 
 
 ## [2025 archive](https://github.com/Tensor-Reloaded/Neural-Networks-Template-2025)
 
