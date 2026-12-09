@@ -18,3 +18,9 @@ Topics:
   * [mixup: Beyond Empirical Risk Minimization](https://arxiv.org/abs/1710.09412)
   * [Mozaic](https://arxiv.org/pdf/2004.12432)
   * https://github.com/albumentations-team/AlbumentationsX
+* Image Segmentation:
+  * https://github.com/qubvel-org/segmentation_models.pytorch
+* Where to find good model implementations, benchmarks & pretrained models:
+  * https://huggingface.co/timm
+  * https://huggingface.co/models
+  * https://paperswithcode.co/
